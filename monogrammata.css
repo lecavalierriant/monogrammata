@@ -34,7 +34,6 @@ p {
 	font-style: italic;
 	font-family: "consolas";
 	color: #aaa;
-	font-size: 0.8em;
 }
 
 .lacuna {
@@ -73,6 +72,8 @@ body {
 img {height: 100px;}
 .duo img {height: 50px;}
 .quattuor img {height: 25px;}
+
+p {font-size: 0.8em;}
 
 table {font-size: 100%;}
 
