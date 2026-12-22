@@ -22,22 +22,12 @@ img {
 }
 .duo img {height: 50px;}
 .quattuor img {height: 25px;}
-.lacuna img {
-	position: absolute;
-	top: 0;
-	transform: translateX(-50%);
-}
 
 p {
 	font-style: italic;
-	font-family: "consolas";
 	color: #aaa;
 }
 
-.lacuna {
-	position: relative;
-	display: inline-block;
-}
 .testimonium {color: cyan;}
 
 @media (min-width: 500px) {
@@ -52,11 +42,6 @@ body {
 img {height: 300px;}
 .duo img {height: 150px;}
 .quattuor img {height: 75px;}
-
-.lacuna {
-	height: 310.67px;
-	width: 300px;
-}
 
 }
 
@@ -75,11 +60,6 @@ p {font-size: 0.8em;}
 
 table {font-size: 100%;}
 
-.lacuna {
-	height: 106px;
-	width: 100px;
-}
-
 }
 
 @media (min-width: 1500px) {
@@ -87,10 +67,5 @@ table {font-size: 100%;}
 body {font-size: 175%;}
 
 img {height: 150px;}
-
-.lacuna {
-	height: 158px;
-	width: 150px;
-}
 
 }
