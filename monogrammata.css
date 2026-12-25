@@ -23,7 +23,7 @@ img {
 .duo img {height: 50px;}
 .quattuor img {height: 25px;}
 
-p {
+p, p * {
 	font-style: italic;
 	font-family: "consolas";
 	color: #aaa;
