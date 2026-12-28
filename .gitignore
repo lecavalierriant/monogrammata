@@ -1,4 +1,4 @@
 /local
 *.ini
-*.xcf
+# *.xcf
 *.url
